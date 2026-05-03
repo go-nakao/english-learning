@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.local
+.env.*.local
+
+apps/api/.venv/
+apps/api/__pycache__/
+apps/api/**/*.py[cod]
+apps/api/db.sqlite3
+
+apps/web/node_modules/
+apps/web/.next/
+apps/web/out/
+
+infra/**/.env
